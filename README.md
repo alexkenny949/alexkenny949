@@ -2,7 +2,7 @@
 
 UCLA Data Theory senior (B.S. June 2027)
 
-AI deployment, Strategy and Operations
+AI Deployment, Strategy and Operations
 
 I like solving problems. I use data and AI to get to better answers.
 
