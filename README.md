@@ -1,8 +1,10 @@
 # Alexander Kenny
 
-UCLA Data Theory senior (B.S. June 2027), looking for full-time roles starting in 2027 in AI deployment, strategy and operations.
+UCLA Data Theory senior (B.S. June 2027)
 
-I like solving messy problems, and I use data and AI to get to better answers faster.
+AI deployment, strategy and operations
+
+I like solving problems. I use data and AI to get to better answers.
 
 ## Featured
 
@@ -13,8 +15,6 @@ I like solving messy problems, and I use data and AI to get to better answers fa
 - Accenture, Consulting Summer Analyst (2026)
 - Alorica, Machine Learning Architecture Intern (2025)
 - MP Biomedicals, Bioinformatics Intern (2024)
-
-Work from these internships is confidential and is not on GitHub.
 
 ## Contact
 
