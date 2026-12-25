@@ -2,7 +2,7 @@
 
 UCLA Data Theory senior (B.S. June 2027), looking for full-time roles starting in 2027 in AI deployment, strategy and operations.
 
-Most of my work is building and testing AI and data tools for business use, then writing down what the results show and what to do next.
+I like solving messy problems, and I use data and AI to get to better answers faster.
 
 ## Featured
 
